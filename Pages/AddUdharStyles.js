@@ -1,0 +1,121 @@
+// AddUdharStyles.js
+import { StyleSheet } from "react-native";
+
+export const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    padding: 15,
+    backgroundColor: "#f9f9f9",
+  },
+  dateText: {
+    fontSize: 20,
+    fontWeight: "bold",
+    marginBottom: 10,
+    color: "#333",
+  },
+  bigInput: {
+    backgroundColor: "#fff",
+    paddingVertical: 12,
+    paddingHorizontal: 10,
+    borderRadius: 8,
+    marginBottom: 8,
+    fontSize: 18,
+    borderWidth: 1,
+    borderColor: "#ddd",
+  },
+  suggestionItem: {
+    flexDirection: "row",
+    alignItems: "center",
+    paddingVertical: 8,
+    paddingHorizontal: 10,
+    backgroundColor: "#eee",
+    borderBottomWidth: 1,
+    borderBottomColor: "#ddd",
+  },
+  suggestionImage: {
+    width: 30,
+    height: 30,
+    marginRight: 8,
+    borderRadius: 4,
+  },
+  suggestionText: {
+    fontSize: 16,
+    color: "#333",
+  },
+  priceRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    marginBottom: 8,
+  },
+  rupee: {
+    fontSize: 20,
+    marginRight: 4,
+    color: "#333",
+  },
+  priceInput: {
+    flex: 1,
+    backgroundColor: "#fff",
+    paddingVertical: 10,
+    paddingHorizontal: 8,
+    fontSize: 18,
+    borderRadius: 8,
+    borderWidth: 1,
+    borderColor: "#ddd",
+  },
+  qtyRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    marginBottom: 12,
+  },
+  qtyBtn: {
+    backgroundColor: "#ccc",
+    paddingHorizontal: 12,
+    paddingVertical: 6,
+    borderRadius: 4,
+  },
+  qtyBtnText: {
+    fontSize: 20,
+    fontWeight: "bold",
+    color: "#000",
+  },
+  qtyText: {
+    marginHorizontal: 12,
+    fontSize: 18,
+    fontWeight: "bold",
+  },
+  actionBtn: {
+    flexDirection: "row",
+    justifyContent: "center",
+    alignItems: "center",
+    paddingVertical: 12,
+    borderRadius: 6,
+    marginBottom: 10,
+  },
+  actionBtnText: {
+    color: "#fff",
+    fontSize: 16,
+    fontWeight: "bold",
+    marginLeft: 6,
+  },
+  historyTitle: {
+    fontSize: 18,
+    fontWeight: "bold",
+    marginTop: 15,
+    marginBottom: 8,
+    color: "#333",
+  },
+  saleItem: {
+    backgroundColor: "#fff",
+    padding: 10,
+    borderRadius: 6,
+    marginBottom: 8,
+    borderWidth: 1,
+    borderColor: "#ddd",
+  },
+  saleText: {
+    fontSize: 16,
+    fontWeight: "bold",
+    color: "#222",
+    marginBottom: 4,
+  },
+});
